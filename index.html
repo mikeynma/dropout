@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DROPOUT: a shooter on a glitching tape, for the 48K ZX Spectrum</title>
+<meta name="description" content="DROPOUT, a shooter for the 48K ZX Spectrum on a tape that is falling to bits: you are the tape head, and HISS, FLUTTER and WOW are coming down the tape. Free.">
+<meta property="og:title" content="DROPOUT: a shooter on a glitching tape, for the 48K ZX Spectrum">
+<meta property="og:description" content="DROPOUT, a shooter for the 48K ZX Spectrum on a tape that is falling to bits: you are the tape head, and HISS, FLUTTER and WOW are coming down the tape. Free.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mikeynma.github.io/dropout/">
+<meta property="og:image" content="https://mikeynma.github.io/dropout/share.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DROPOUT: the name in torn yellow and red letters inside blue and yellow loading stripes, beside the loading screen, a cassette with its tape chewed out">
+<link rel="canonical" href="https://mikeynma.github.io/dropout/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mikeynma.github.io/dropout/share.png">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/geist-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script src="/count.js" defer></script>
+</head>
+<body>
+<div class="tape" aria-hidden="true"></div>
+<div class="hubbar"><div class="wrap"><a href="https://mikeynma.github.io/spectrum/">&larr; All classic Spectrum games and demos</a></div></div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="DROPOUT, the front page"><img src="icon.png" width="32" height="32" alt=""><span>DROPOUT</span></a>
+    <nav aria-label="Sections"><a href="#demos">The game</a><a href="#loading">Loading it</a><a href="#news">What's new</a><a href="#about">About</a></nav>
+  </div>
+</header>
+
+<main>
+<section class="hero wrap">
+  <div class="hero-text">
+    <h1><img class="logo" src="logo.png" width="552" height="200" alt="DROPOUT"></h1>
+    <p class="lead">The tape is glitching. Shoot the faults off it before they eat it.</p>
+    <p>A shooter for the 48K ZX Spectrum. You are the tape head. HISS, FLUTTER and WOW are coming down the tape a row at a time, faster as they thin out, and there are four splice blocks to hide behind. Even the loading screen comes in torn. Free.</p>
+    <div class="actions">
+      <a class="btn" href="#demos">Look round</a>
+      <a class="btn btn-ghost" href="demos/the-game/">How to play</a>
+    </div>
+  </div>
+  <figure class="hero-shot">
+    <video src="videos/the-game.mp4" poster="shots/the-game/loading.png" width="1056" height="864" muted loop playsinline controls preload="metadata" aria-label="DROPOUT: the tape is glitching: The tape loading, its picture tearing as it comes in, then a game, filmed in our own emulator. Turn the sound on"></video>
+    <figcaption>The tape loading, its picture tearing as it comes in, then a game, filmed in our own emulator. Turn the sound on.</figcaption>
+  </figure>
+</section>
+
+<section id="demos" class="wrap">
+  <p class="eyebrow">The game</p>
+  <h2>You are the tape head</h2>
+  <p class="sub">A page on the game, with hints and how its loading screen works, and an inlay to print for the case.</p>
+  <div class="demos">
+    <article class="demo card">
+      <div class="demo-media"><a class="shot" href="shots/the-game/playing.png" data-caption="Track 1, thirteen glitches down."><img src="shots/the-game/playing.png" width="640" height="512" loading="lazy" alt="Rows of small magenta, cyan and yellow glitches with gaps shot in them, four green striped blocks, a white tape head on a yellow tape, SCORE 0190, HEADS 3, TRACK 01"></a></div>
+      <div class="demo-text">
+        <p class="badges"><span class="badge m48K">48K</span><span class="date">24 December 2026</span></p>
+        <h3><a href="demos/the-game/">DROPOUT: the tape is glitching</a></h3>
+        <p>A shooter for the 48K Spectrum, on a tape that is falling to bits. HISS, FLUTTER and WOW are coming down it a row at a time, and you are the tape head at the bottom.</p>
+        <p class="links"><a class="btn btn-small" href="demos/the-game/">How to play</a><a class="btn btn-small btn-ghost" href="files/dropout.tap" download>.tap</a></p>
+      </div>
+    </article>
+    <article class="demo card">
+      <div class="demo-media"><a class="shot" href="shots/the-inlay/cover.png" data-caption="The cover painting. Covers of the time never looked like the game either."><img src="shots/the-inlay/cover.png" width="756" height="960" loading="lazy" alt="The DROPOUT cover painting: a chrome tape head on a road of brown tape with holes burnt in it, firing a beam into a burst of yellow static in front of a huge glowing reel, a twisted magenta ribbon on the left and a jagged cyan wave on the right, the title in torn yellow and red metal"></a></div>
+      <div class="demo-text">
+        <p class="badges"><span class="badge m48K">48K</span><span class="date">24 December 2026</span></p>
+        <h3><a href="demos/the-inlay/">The inlay: print it, fold it, put it in a case</a></h3>
+        <p>A cassette inlay at real size, with a painted cover, and a leaflet of instructions that folds in behind it.</p>
+        <p class="links"><a class="btn btn-small" href="demos/the-inlay/">See the inlay</a><a class="btn btn-small btn-ghost" href="files/dropout-inlay.pdf" download>inlay .pdf</a></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="loading" class="wrap">
+  <div class="card download">
+    <div>
+      <p class="eyebrow">Loading it</p>
+      <h2>Load the tape</h2>
+      <p>One tape, for a 48K. Two and a half minutes, and worth watching.</p>
+      <p class="meta">Tapes last built: 24 December 2026.</p>
+    </div>
+    <ol class="steps">
+      <li><b>In an emulator:</b> choose a 48K, open the <code>.tap</code>, type <code>LOAD ""</code> if it doesn't for you, and let the tape play. Turn instant loading off.</li>
+      <li><b>On a real 48K:</b> type <code>LOAD ""</code> and play the tape.</li>
+      <li><b>On a 128K or +2:</b> choose <b>Tape Loader</b> and play the tape.</li>
+      <li><b>Then press 0.</b> O and P move, and any key on the bottom row fires.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="news" class="wrap">
+  <p class="eyebrow">Changelog</p>
+  <h2>What's new</h2>
+  <div class="log card">
+    <ul>
+      <li><time datetime="2026-12-24">24 December 2026</time> <b>DROPOUT</b>, <a href="demos/the-game/">a shooter on a tape that is falling to bits</a>, for the 48K Spectrum. With <a href="demos/the-inlay/">a cassette inlay to print</a>.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="about" class="wrap">
+  <p class="eyebrow">About</p>
+  <h2>How it's made</h2>
+  <div class="grid cards">
+    <article class="card"><h3>Our own tools</h3><p>An assembler and a Spectrum emulator written for this work, in JavaScript, which model the machine's timing to the T-state.</p></article>
+    <article class="card"><h3>Played on every build</h3><p>The emulator loads the tape as sound and then plays long games, comparing the screen with the game's own idea of it on every frame.</p></article>
+    <article class="card"><h3>Then looked at</h3><p>Every check leaves a screenshot, because a picture shows what a check can miss.</p></article>
+  </div>
+</section>
+</main>
+
+<footer class="wrap foot">
+  <img src="icon.png" width="24" height="24" alt="">
+  <div>
+    <p>DROPOUT is a game by Lawsyal for the 48K ZX Spectrum, written in Z80 assembly with our own assembler and emulator. From the maker of <a href="https://mikeynma.github.io/pilot-tone/">PILOT TONE</a> (another game on a tape), <a href="https://mikeynma.github.io/borders-and-loaders/">Borders &amp; Loaders</a> (more loading screens that misbehave) and the <a href="https://mikeynma.github.io/spectrum-sound-lab/">Spectrum Sound Lab</a> (more of the six-voice beeper).</p>
+    <p class="small">The game, its pictures and music are original. Text in Geist, under the SIL Open Font License.</p>
+  </div>
+</footer>
+<dialog class="lightbox" aria-label="Screenshot">
+  <figure><div class="lb-view"><img alt=""></div><figcaption></figcaption></figure>
+  <div class="lb-zoom" role="group" aria-label="Zoom">
+    <button type="button" class="lb-out" aria-label="Zoom out">&minus;</button>
+    <button type="button" class="lb-fit" aria-label="Fit it to the screen">Fit</button>
+    <button type="button" class="lb-in" aria-label="Zoom in">+</button>
+  </div>
+  <button class="lb-btn lb-prev" type="button" aria-label="Previous picture">&lsaquo;</button>
+  <button class="lb-btn lb-next" type="button" aria-label="Next picture">&rsaquo;</button>
+  <button class="lb-btn lb-close" type="button" autofocus aria-label="Close">&times;</button>
+</dialog>
+<script src="site.js"></script>
+</body>
+</html>
